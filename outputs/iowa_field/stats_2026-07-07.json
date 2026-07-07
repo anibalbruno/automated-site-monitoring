@@ -1,0 +1,48 @@
+{
+ "site": "Corn-belt fields north of Ames, Iowa, USA",
+ "epsg": 32615,
+ "cur_window": "2026-04-08 \u2192 2026-07-07",
+ "prev_window": "2025-04-08 \u2192 2025-07-07",
+ "ndvi_mean": 0.40470632910728455,
+ "ndvi_prev_mean": 0.3966318368911743,
+ "anom_mean": 0.008074494078755379,
+ "pct_stress": 10.747894278245717,
+ "pct_improve": 16.45367412140575,
+ "composition": {
+  "Cropland": 507.6,
+  "Trees": 101.5,
+  "Grassland": 70.8,
+  "Built-up": 8.6,
+  "Water": 0.1
+ },
+ "n_scenes_cur": 6,
+ "n_scenes_prev": 6,
+ "valid_cur": 1.0,
+ "scenes": {
+  "current": [
+   "S2B_15TVG_20260515_0_L2A",
+   "S2C_15TVG_20260513_0_L2A",
+   "S2A_15TVG_20260525_1_L2A",
+   "S2B_15TVG_20260418_0_L2A",
+   "S2C_15TVG_20260612_0_L2A",
+   "S2A_15TVG_20260601_0_L2A"
+  ],
+  "reference": [
+   "S2C_15TVG_20250508_0_L2A",
+   "S2B_15TVG_20250619_0_L2A",
+   "S2C_15TVG_20250408_0_L2A",
+   "S2B_15TVG_20250510_0_L2A",
+   "S2B_15TVG_20250622_0_L2A",
+   "S2C_15TVG_20250415_0_L2A"
+  ]
+ },
+ "timing_seconds": {
+  "site_setup": 0.0,
+  "composites": 304.4,
+  "products": 5.8,
+  "narrative": 0.0,
+  "bulletin": 0.6,
+  "TOTAL": 310.8
+ },
+ "narrative": "Between 2026-04-08 \u2192 2026-07-07 the median NDVI over Corn-belt fields north of Ames, Iowa, USA was 0.40, compared with 0.40 for the same window one year earlier (anomaly +0.01). 16% of the site improved beyond +0.08 versus last year. Land cover (ESA WorldCover 2021): Cropland 508 ha, Trees 102 ha, Grassland 71 ha. Composites used 6 current and 6 reference scenes; 100% of pixels cloud-free after masking."
+}
