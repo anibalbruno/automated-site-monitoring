@@ -1,0 +1,49 @@
+{
+ "site": "Farmland near Young, NSW, Australia",
+ "epsg": 32755,
+ "cur_window": "2026-04-08 \u2192 2026-07-07",
+ "prev_window": "2025-04-08 \u2192 2025-07-07",
+ "ndvi_mean": 0.6570693850517273,
+ "ndvi_prev_mean": 0.398186594247818,
+ "anom_mean": 0.2588827908039093,
+ "pct_stress": 0.46925037579243184,
+ "pct_improve": 88.06352525978694,
+ "composition": {
+  "Grassland": 468.4,
+  "Trees": 272.0,
+  "Built-up": 10.6,
+  "Water": 8.2,
+  "Cropland": 5.5,
+  "Bare / sparse": 0.4
+ },
+ "n_scenes_cur": 6,
+ "n_scenes_prev": 6,
+ "valid_cur": 1.0,
+ "scenes": {
+  "current": [
+   "S2C_55HFB_20260421_0_L2A",
+   "S2B_55HFB_20260705_0_L2A",
+   "S2C_55HFB_20260521_0_L2A",
+   "S2B_55HFB_20260416_0_L2A",
+   "S2B_55HFB_20260625_0_L2A",
+   "S2A_55HFB_20260423_1_L2A"
+  ],
+  "reference": [
+   "S2C_55HFB_20250605_0_L2A",
+   "S2A_55HFB_20250627_1_L2A",
+   "S2B_55HFB_20250411_0_L2A",
+   "S2B_55HFB_20250501_0_L2A",
+   "S2A_55HFB_20250408_1_L2A",
+   "S2B_55HFB_20250511_0_L2A"
+  ]
+ },
+ "timing_seconds": {
+  "site_setup": 0.0,
+  "composites": 296.4,
+  "products": 6.0,
+  "narrative": 0.0,
+  "bulletin": 0.6,
+  "TOTAL": 303.0
+ },
+ "narrative": "Between 2026-04-08 \u2192 2026-07-07 the median NDVI over Farmland near Young, NSW, Australia was 0.66, compared with 0.40 for the same window one year earlier (anomaly +0.26). 88% of the site improved beyond +0.08 versus last year. Land cover (ESA WorldCover 2021): Grassland 468 ha, Trees 272 ha, Built-up 11 ha. Composites used 6 current and 6 reference scenes; 100% of pixels cloud-free after masking."
+}

@@ -1,0 +1,5 @@
+pystac-client
+rasterio
+numpy
+shapely
+matplotlib

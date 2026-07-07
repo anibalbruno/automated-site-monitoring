@@ -1,0 +1,50 @@
+{
+ "site": "Lujan demo parcel, Buenos Aires, AR",
+ "epsg": 32721,
+ "cur_window": "2026-04-08 \u2192 2026-07-07",
+ "prev_window": "2025-04-08 \u2192 2025-07-07",
+ "ndvi_mean": 0.6434720158576965,
+ "ndvi_prev_mean": 0.5980941653251648,
+ "anom_mean": 0.04537786543369293,
+ "pct_stress": 14.973913955378446,
+ "pct_improve": 34.24874813202947,
+ "composition": {
+  "Cropland": 409.8,
+  "Grassland": 275.1,
+  "Trees": 77.5,
+  "Bare / sparse": 0.4,
+  "Shrubland": 0.0,
+  "Built-up": 0.0,
+  "Water": 0.0
+ },
+ "n_scenes_cur": 6,
+ "n_scenes_prev": 6,
+ "valid_cur": 1.0,
+ "scenes": {
+  "current": [
+   "S2B_21HUB_20260512_0_L2A",
+   "S2C_21HUB_20260616_0_L2A",
+   "S2C_21HUB_20260427_1_L2A",
+   "S2C_21HUB_20260427_0_L2A",
+   "S2B_21HUB_20260412_0_L2A",
+   "S2C_21HUB_20260626_0_L2A"
+  ],
+  "reference": [
+   "S2B_21HUB_20250427_0_L2A",
+   "S2C_21HUB_20250601_0_L2A",
+   "S2C_21HUB_20250701_0_L2A",
+   "S2C_21HUB_20250611_0_L2A",
+   "S2C_21HUB_20250522_0_L2A",
+   "S2B_21HUB_20250626_0_L2A"
+  ]
+ },
+ "timing_seconds": {
+  "site_setup": 0.0,
+  "composites": 352.9,
+  "products": 11.7,
+  "narrative": 0.0,
+  "bulletin": 0.6,
+  "TOTAL": 365.2
+ },
+ "narrative": "Between 2026-04-08 \u2192 2026-07-07 the median NDVI over Lujan demo parcel, Buenos Aires, AR was 0.64, compared with 0.60 for the same window one year earlier (anomaly +0.05). 34% of the site improved beyond +0.08 versus last year. Land cover (ESA WorldCover 2021): Cropland 410 ha, Grassland 275 ha, Trees 78 ha. Composites used 6 current and 6 reference scenes; 100% of pixels cloud-free after masking."
+}
